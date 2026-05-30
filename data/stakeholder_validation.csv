@@ -1,0 +1,19 @@
+validation_id,requirement_id,stakeholder_group,validation_method,open_question,confidence,close_loop_action
+VAL-003,REQ-003,Programmatic,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-004,REQ-004,Ad Operations,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-008,REQ-008,Foundational Data,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-001,REQ-001,Planning,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-005,REQ-005,Media Operations,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-011,REQ-011,Planning,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-009,REQ-009,AI and Automation,Working session,Confirm release note language and owner handoff,92,Hold in backlog with owner and revisit date
+VAL-017,REQ-017,Product Owner,Working session,Confirm release note language and owner handoff,92,Move to sprint-ready review with Product Owner
+VAL-013,REQ-013,Ad Operations,Follow-up interview,Does this acceptance criteria match the actual handoff,68,Run practitioner playback and update acceptance criteria
+VAL-018,REQ-018,AI and Automation,Follow-up interview,Does this acceptance criteria match the actual handoff,68,Schedule Foundational Data dependency review
+VAL-014,REQ-014,Media Operations,Follow-up interview,Which source is authoritative and when is it available,56,Schedule Foundational Data dependency review
+VAL-002,REQ-002,Investment,Follow-up interview,Does this acceptance criteria match the actual handoff,68,Run practitioner playback and update acceptance criteria
+VAL-006,REQ-006,Analytics,Follow-up interview,Does this acceptance criteria match the actual handoff,68,Run practitioner playback and update acceptance criteria
+VAL-007,REQ-007,Finance,Follow-up interview,Which source is authoritative and when is it available,56,Schedule Foundational Data dependency review
+VAL-015,REQ-015,Analytics,Follow-up interview,Who owns the next validation session,48,Run practitioner playback and update acceptance criteria
+VAL-010,REQ-010,Product Owner,Follow-up interview,Who owns the next validation session,48,Run practitioner playback and update acceptance criteria
+VAL-016,REQ-016,Finance,Follow-up interview,Which source is authoritative and when is it available,56,Schedule Foundational Data dependency review
+VAL-012,REQ-012,Investment,Follow-up interview,Who owns the next validation session,48,Schedule Foundational Data dependency review

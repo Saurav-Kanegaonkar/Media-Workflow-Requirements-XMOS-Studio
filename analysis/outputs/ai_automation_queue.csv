@@ -1,0 +1,19 @@
+requirement_id,workflow_id,data_source,taxonomy_maturity,api_dependency,input_structure,exception_rate,automation_value,human_review,readiness_decision
+REQ-008,WF-008,Client hierarchy and taxonomy registry,Ready,Taxonomy registry service,Structured,14,87.3,Recommended,Candidate for AI assist
+REQ-001,WF-001,Planning brief and audience taxonomy,Needs standardization,Brief intake API,Structured,15,86.1,Recommended,Candidate for AI assist
+REQ-005,WF-005,Pacing feed and booked budget,Needs standardization,Pacing warehouse table,Structured,16,84.8,Recommended,Candidate for AI assist
+REQ-014,WF-005,Pacing feed and booked budget,Blocked by dependency,Pacing warehouse table,Partially structured,17,83.3,Required,Fix data foundation first
+REQ-011,WF-001,Planning brief and audience taxonomy,Needs standardization,Brief intake API,Structured,15,82.5,Recommended,Candidate for AI assist
+REQ-013,WF-004,Ad server campaign shell,Needs standardization,Ad server trafficking API,Partially structured,16,82.1,Recommended,Template or rules automation
+REQ-009,WF-009,Workflow observation and task inventory,Needs standardization,Automation candidate registry,Partially structured,15,80.8,Required,Template or rules automation
+REQ-017,WF-010,Portal usage event stream,Needs standardization,Product analytics event stream,Structured,14,80.5,Required,Candidate for AI assist
+REQ-018,WF-009,Workflow observation and task inventory,Blocked by dependency,Automation candidate registry,Partially structured,16,80.5,Required,Fix data foundation first
+REQ-003,WF-003,DSP setup and package metadata,Ready,DSP metadata export,Structured,14,80.2,Recommended,Candidate for AI assist
+REQ-007,WF-007,Insertion order and invoice ledger,Blocked by dependency,Finance reconciliation extract,Partially structured,18,78.2,Required,Fix data foundation first
+REQ-002,WF-002,Inventory marketplace and rate table,Needs standardization,Partner inventory API,Partially structured,17,77.9,Required,Template or rules automation
+REQ-004,WF-004,Ad server campaign shell,Needs standardization,Ad server trafficking API,Structured,15,77.8,Recommended,Template or rules automation
+REQ-006,WF-006,Attribution table and KPI definitions,Needs standardization,BI semantic layer,Partially structured,17,75.9,Required,Template or rules automation
+REQ-016,WF-007,Insertion order and invoice ledger,Blocked by dependency,Finance reconciliation extract,Partially structured,18,75.0,Required,Fix data foundation first
+REQ-015,WF-006,Attribution table and KPI definitions,Needs standardization,BI semantic layer,Partially structured,16,74.5,Recommended,Template or rules automation
+REQ-012,WF-002,Inventory marketplace and rate table,Blocked by dependency,Partner inventory API,Partially structured,17,74.2,Required,Fix data foundation first
+REQ-010,WF-010,Portal usage event stream,Needs standardization,Product analytics event stream,Partially structured,16,73.8,Recommended,Template or rules automation

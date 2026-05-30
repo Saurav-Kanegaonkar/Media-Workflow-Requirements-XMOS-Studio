@@ -1,6 +1,7 @@
 # Analysis Plan
 
-1. Aggregate daily metrics at workflow handoff grain.
-2. Join events and action candidates to find high-risk operating segments.
-3. Rank the queue by risk, quality, and estimated impact.
-4. Convert the top issues into stakeholder-ready recommendations.
+1. Map workflow observations by team, handoff, decision point, data dependency, pain point, and divergence type.
+2. Convert high-friction handoffs into requirements with user stories, acceptance criteria counts, validation status, and build recommendations.
+3. Score requirements using user impact, technical feasibility, strategic alignment, data readiness, practitioner validation, and ambiguity risk.
+4. Join requirements to data and AI readiness evidence so automation recommendations are tied to source quality and human review needs.
+5. Track released portal features through usage, task completion, friction events, and underutilization reason.

@@ -1,0 +1,7 @@
+feature_id,feature_name,primary_team,weekly_active_usage,task_completion,friction_events,underutilization_reason,adoption_health,recommended_action
+FEAT-006,Invoice exception context,Finance,47,44,26,Fit,51.3,Add finance-specific view before wider rollout
+FEAT-003,Pacing source selector,Media Operations,58,52,21,Fit,59.9,Revisit source hierarchy with operations and analytics leads
+FEAT-005,AI automation intake,AI and Automation,63,61,17,Usability,66.2,Pre-fill workflow evidence from discovery notes
+FEAT-001,Structured brief intake,Planning,74,68,13,Awareness,74.3,Add planner lead walkthrough and pin intake checklist
+FEAT-004,Taxonomy readiness gate,Foundational Data,69,73,10,Awareness,74.7,Show gate status inside onboarding setup
+FEAT-002,Launch QA exception log,Ad Operations,81,79,7,Usability,82.6,Reduce duplicate fields and add one-click exception closeout
