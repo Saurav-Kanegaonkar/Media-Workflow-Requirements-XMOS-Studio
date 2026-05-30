@@ -6,8 +6,8 @@ I joined 5,040 daily metric rows, 760 source events, and 220 action candidates f
 
 ## Findings
 
-- The highest-priority workflow handoff is WOR004 with a priority score of 110.19.
-- The top queue combines 53.4 average risk with 79.6 quality score and $987,559 estimated impact.
+- The highest-priority workflow handoff is WOR008 with a priority score of 100.67.
+- The top queue combines 50.0 average risk with 80.4 quality score and $887,378 estimated impact.
 - The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
 
 ## Recommendation
